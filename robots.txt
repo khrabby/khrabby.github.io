@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://k-hrabby.github.io/sitemap.xml
